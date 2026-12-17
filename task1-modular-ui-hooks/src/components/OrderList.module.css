@@ -1,0 +1,1 @@
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.foot{display:flex;justify-content:space-between;align-items:center}.empty{text-align:center;padding:32px;border:2px dashed #9aa8b5}
