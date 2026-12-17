@@ -1,0 +1,7 @@
+body{margin:0;background:#eef1f4;color:#17212b;font-family:"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:16px}
+input{flex:1;min-width:0;padding:10px;border:1px solid #9aa8b5;border-radius:4px;font:inherit}
+button{padding:8px 14px;border:1px solid #14466b;border-radius:4px;background:#fff;color:#14466b;cursor:pointer}
+button[aria-pressed=true],button[type=submit]{background:#14466b;color:#fff}
+form,.row{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}
+.error{color:#a4161a;margin:0}
