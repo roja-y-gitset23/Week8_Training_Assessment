@@ -1,0 +1,8 @@
+body{margin:0;background:#eef1f4;color:#17212b;font-family:"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:16px}
+section,.fallback{background:#fff;border-radius:4px;padding:12px;margin:12px 0}
+button,input,select{padding:6px 10px;margin:2px;font:inherit}
+li{margin:4px 0}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:2px 6px;border-bottom:1px solid #dde3e8}
+.scroll{height:300px;overflow:auto}.error,.fallback{color:#a4161a}
+.backdrop{position:fixed;inset:0;background:#0008;display:grid;place-items:center}
+.dialog{background:#fff;padding:20px;border-radius:6px;width:min(90%,360px)}
